@@ -1,0 +1,6 @@
+selenium
+pandas
+webdriver-manager
+requests
+beautifulsoup4
+rich
